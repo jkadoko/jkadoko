@@ -24,6 +24,15 @@ I use AI tools such as Google Antigravity IDE, Gemini CLI, Claude Code, and Note
 *   **[GroceryBuddy](https://g-buddy.jonahkadoko.com/)**: A smart kitchen management and grocery tracking app designed to reduce waste and streamline shopping.
 *   **[Circle Packing Calculator](https://ai-research.jonahkadoko.com/circle-packing-calculator.php)**: An interactive tool to calculate and visualize how many small circles fit into a larger shape.
 *   **[AI CAD](https://ai-research.jonahkadoko.com/ai-cad-fusion-agents.php)**: AI integrations and tools for Autodesk Fusion and OnShape.
+*   **[AI CAD — FreeCAD](https://github.com/jkadoko/ai-cad-freecad)**: Agentic mechanical CAD modeling in FreeCAD (spur & helical gears, clamps, parametric parts).
+*   **[AI CAD — Blender](https://github.com/jkadoko/blender-analysis)**: Agentic 3D scene and animation workflows in Blender.
+*   **[Furniture CAD](https://github.com/jkadoko/furniture-cad)**: Parametric 3D furniture and woodworking CAD assemblies with studio renders and DFA exploded views.
+
+### 🪑 Agentic CAD Showcase
+
+| Mitered 4-Door Credenza | Slatted Pedestal Dining Table | Splayed C-Table |
+| :---: | :---: | :---: |
+| ![Mitered 4-Door Credenza](assets/mitered_4door_credenza.png) | ![Slatted Pedestal Dining Table](assets/slatted_pedestal_dining_table.png) | ![Splayed C-Table](assets/splayed_c_table.png) |
 *   **[AI Workshop Series](https://github.com/jkadoko/ai-workshop-series)**: Educational materials and scripts for AI workshop series that I host.
 
 ---
